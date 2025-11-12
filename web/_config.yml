@@ -1,0 +1,16 @@
+title: Cristian González - Portfolio
+description: Desarrollador de videojuegos e Ingeniero en Informática
+url: "https://itsBocchi.github.io"
+baseurl: ""
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+plugins:
+  - jekyll-feed
+
+# Exclude files
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
